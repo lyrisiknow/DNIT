@@ -1,0 +1,16 @@
+network,condition,ratio,pr_auc,n_results,n_sim
+LFR(Small),Complete labels,0.0,0.3113,1,100
+LFR(Medium),Complete labels,0.0,0.1591,1,1000
+Email,Complete labels,0.0,0.0599,1,1005
+Workplace,Complete labels,0.0,0.3184,1,92
+Mastodon,Complete labels,0.0,0.0449,1,1340
+LFR(Small),30% missing labels,0.3,0.3113,1,100
+LFR(Medium),30% missing labels,0.3,0.1589,1,1000
+Email,30% missing labels,0.3,0.0674,1,1005
+Workplace,30% missing labels,0.3,0.3181,1,92
+Mastodon,30% missing labels,0.3,0.0458,1,1340
+LFR(Small),30% incorrect labels,0.3,0.3113,1,100
+LFR(Medium),30% incorrect labels,0.3,0.158,1,1000
+Email,30% incorrect labels,0.3,0.0582,1,1005
+Workplace,30% incorrect labels,0.3,0.3182,1,92
+Mastodon,30% incorrect labels,0.3,0.0443,1,1340

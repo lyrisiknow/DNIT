@@ -1,0 +1,6 @@
+dataset,n_sim,run,mode,ratio,actual_ratio,n_changed,n_repeats,roc_auc_mean,roc_auc_std,pr_auc_mean,pr_auc_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,seed_accuracy_mean,seed_accuracy_std,training_seconds_mean,training_seconds_std
+LFR(Small),100,0,missing,0.0,0.0,0,1,0.7187,0.0,0.3113,0.0,0.429,0.0,0.135,0.0,0.206,0.0,0.46,0.0,11.268671368001378,0.0
+LFR(Medium),1000,0,missing,0.0,0.0,0,1,0.8611,0.0,0.1591,0.0,0.359,0.0,0.145,0.0,0.206,0.0,0.233,0.0,151.14055820300018,0.0
+eu,1005,0,missing,0.0,0.0,0,1,0.7623,0.0,0.0599,0.0,0.019,0.0,0.015,0.0,0.017,0.0,0.3990049751243781,0.0,91.62649842700012,0.0
+workplace,92,0,missing,0.0,0.0,0,1,0.7177,0.0,0.3184,0.0,0.337,0.0,0.109,0.0,0.164,0.0,0.22826086956521738,0.0,15.4450801160001,0.0
+mastodon,1340,0,missing,0.0,0.0,0,1,0.7786,0.0,0.0449,0.0,0.059,0.0,0.065,0.0,0.062,0.0,0.31716417910447764,0.0,203.13764537800125,0.0

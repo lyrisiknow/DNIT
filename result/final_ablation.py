@@ -82,6 +82,19 @@ def draw_sub_barplot(ax, n_list, title_text):
     rects2 = ax.bar(x_indices + bar_width/2, auc_minus_vals, bar_width,
                     alpha=OPACITY, color=COLOR_AUC_MINUS, edgecolor=LIGHT_EDGE, 
                     linewidth=1.5, hatch='\\\\', label='auc-')
+
+    # 在左侧完整模型的柱顶标注相比去掉社区模块后的 PR-AUC 提升量。
+    # 正数表示完整模型更高；缺少任一结果时不计算差值。
+    for n, rect, auc, auc_minus in zip(n_list, rects1, auc_vals, auc_minus_vals):
+        if 'auc' not in data_map[n] or 'auc-' not in data_map[n]:
+            continue
+        delta = auc - auc_minus
+        ax.annotate(
+            f'{delta:+.4f}',
+            xy=(rect.get_x() + rect.get_width() / 2, rect.get_height()),
+            xytext=(3, 5), textcoords='offset points',
+            ha='center', va='bottom', fontsize=12,
+        )
     
     # 坐标轴与标签美化
     ax.set_xlabel('Network size', fontsize=fn, labelpad=6)
@@ -89,7 +102,9 @@ def draw_sub_barplot(ax, n_list, title_text):
     ax.set_xticks(x_indices)
     ax.set_xticklabels([str(n) for n in n_list], fontsize=fn-2)
     ax.tick_params(axis='y', labelsize=12)
-    ax.set_ylim(bottom=0)
+    # 为柱顶的差值标注留出空间。
+    max_height = max(auc_vals + auc_minus_vals)
+    ax.set_ylim(0, max_height * 1.15 if max_height > 0 else 1)
     
     # 移除上方和右侧的边框（保持坐标轴本身是清晰的纯黑）
     ax.spines['top'].set_visible(False)

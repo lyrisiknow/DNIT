@@ -42,7 +42,7 @@ datasets = [
         "time_regex": r'^workplace_(.+)_p(\d+)$'
     },
     {
-        "name": "mastodon",
+        "name": "Mastodon",
         "auc_file": "result_process.jsonl",
         "time_file": "time_process.jsonl",
         "auc_regex": r'^mastodon_(.+)_p(\d+)auc$',
