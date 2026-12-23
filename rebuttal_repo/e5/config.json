@@ -1,0 +1,7 @@
+{
+ "version":"independent-v1", "seed_base":50100, "em_tol":1e-6, "em_max":500,
+ "t0":100, "tf":1, "L":200, "K":8, "sigma":0.05, "floor":1e-12,
+ "epsilon":0.05, "sensitivity":[0.01,0.1],
+ "initialization":"uniform(0,1) per directed candidate", "sa":"one coordinate, clip, proposals per temperature, minimize negative log likelihood",
+ "primary":"independent SA vs short ComInf, Holm over three metrics per scale; EM start and long budget exploratory"
+}

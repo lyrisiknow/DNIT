@@ -1,0 +1,13 @@
+{
+ "design":"new paired experiment, not historical replay",
+ "primary":"F1 ComInf minus TWIND, two-sided exact paired sign-flip test, one primary contrast, alpha .05",
+ "secondary":"descriptive only; percentile paired bootstrap 95% CI, 20000 resamples, seed 771",
+ "unit":"independent graph and cascades", "replicates":10,
+ "graph_seed_base":42,"cascade_seed_base":9021,"model_seed_base":21021,
+ "n":1000,"cascades":1500,"average_degree":10,"min_community":30,"max_community":60,"max_degree":30,
+ "tau1":2.0,"tau2":2.0,"mu":0.1,"intra":[0.1,0.2],"inter":[0.05,0.1],
+ "stage1":50,"stage2":100,"gamma":0.1,"lr":0.01,"l1_lambda":0.001,
+ "evaluation":"undirected OR; max scores; all i<j including pruned; no holdout, network recovery; all activations observed",
+ "threshold":"paper absolute imbalance, beta_th=1, grid 1e-6 to 0.9, 2000 points, largest tie",
+ "pilot":"100 nodes, 100 cascades, 3+5 steps, excluded"
+}

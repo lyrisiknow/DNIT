@@ -1,0 +1,20 @@
+{
+  "status": "design_only_blocked_on_submission_artifacts",
+  "dataset": "LFR Medium",
+  "nodes": 1000,
+  "cascades": 1500,
+  "methods": ["ComInf", "TWIND"],
+  "first_check": "recover original paired inputs and predictions before any new simulation",
+  "primary_metric": "F1 at prespecified thresholds",
+  "secondary_binary": ["precision", "recall", "MCC"],
+  "continuous_only": ["ROC-AUC", "average_precision"],
+  "exclude_self_loops": true,
+  "include_pruned_pairs": true,
+  "pair_orientation": null,
+  "graph_seed": null,
+  "cascade_seed": null,
+  "initialization_seed": null,
+  "shared_inputs": ["graph", "cascades", "observation_mask", "split"],
+  "planned_independent_graphs": 5,
+  "undefined_metric": null
+}
